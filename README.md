@@ -10,6 +10,8 @@ My tech stack focuses on..
 - [Cross-platform Apps (mobile, web, desktop)](https://flutter.dev/development/mobile)
 - [Progressive Web Apps (PWAs)](https://nextjs.org/docs/app/guides/progressive-web-apps)
 - [Workflow Automation](https://en.wikipedia.org/wiki/Business_process_automation)
+- Home Servers
+- Home Automation (Smart Home)
 - Backend (APIs)
 - [Command-line Interfaces (CLIs)](https://go.dev/solutions/clis)
 - [CRO](https://en.wikipedia.org/wiki/Conversion_rate_optimization) [landing pages](https://nextjstemplates.com/landing-page) and
@@ -21,6 +23,8 @@ built with..
   - [Go](https://go.dev/)
   - [Python](https://www.python.org/)
   - [n8n](https://n8n.io/)
+  - Nix (NixOS)
+  - Home Assistant
   - [Node.js](https://nodejs.org/)
   - [Wordpress](https://wordpress.org/)
   - [Supabase](http://supabase.com/)
