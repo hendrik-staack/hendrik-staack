@@ -14,8 +14,8 @@ My tech stack focuses on..
 - [Command-line Interfaces (CLIs)](https://go.dev/solutions/clis)
 - [CRO](https://en.wikipedia.org/wiki/Conversion_rate_optimization) [landing pages](https://nextjstemplates.com/landing-page) and
 - [Websites](https://wordpress.org/)
-- Home Servers
 - Home Automation (Smart Home)
+- Home Servers (NAS, Media Server and much more)
 
 built with..
   - [Flutter](https://flutter.dev/) ([Dart](https://dart.dev/))
@@ -27,8 +27,8 @@ built with..
   - [Wordpress](https://wordpress.org/)
   - [Supabase](http://supabase.com/)
   - [Firebase](https://firebase.google.com/)
-  - Nix (NixOS)
   - Home Assistant
+  - Nix (NixOS)
   - and more.
 
 # 👀 Open to work
